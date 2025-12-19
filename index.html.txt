@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduTrack | Attendance System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7ff;
+    }
+
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 34px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      color: #1e40af;
+      margin-top: 0;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .feature {
+      background: #eef2ff;
+      padding: 15px;
+      border-radius: 12px;
+      font-size: 14px;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    #preview {
+      display: none;
+      margin-top: 30px;
+    }
+
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .dash {
+      background: #f9fafb;
+      padding: 20px;
+      border-radius: 14px;
+      border-left: 5px solid #2563eb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>EduTrack</h1>
+  <p>Smart Attendance & Behavior Tracking System</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>About EduTrack</h2>
+    <p>
+      EduTrack is a smart digital system designed to track attendance and student behavior
+      inside schools using dashboards in every class, lab, and workshop.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Key Features</h2>
+    <div class="features">
+      <div class="feature">✔ Fast attendance registration</div>
+      <div class="feature">✔ Central dashboard for management</div>
+      <div class="feature">✔ Behavior notes tracking</div>
+      <div class="feature">✔ Reduce human errors</div>
+      <div class="feature">✔ Save time and effort</div>
+      <div class="feature">✔ Smart school management</div>
+    </div>
+  </div>
+
+  <div class="card center">
+    <button onclick="showPreview()">Preview Dashboard</button>
+
+    <div id="preview">
+      <h2>Dashboard Preview</h2>
+
+      <div class="dashboard">
+        <div class="dash">
+          <h3>Class Dashboard</h3>
+          <p>✔ Attendance recorded</p>
+          <p>✔ Behavior notes added</p>
+        </div>
+
+        <div class="dash">
+          <h3>Lab / Workshop</h3>
+          <p>✔ Real-time updates</p>
+          <p>✔ Student monitoring</p>
+        </div>
+
+        <div class="dash">
+          <h3>Main Admin Panel</h3>
+          <p>✔ All classes overview</p>
+          <p>✔ Fast decision making</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2025 EduTrack – Smart School System
+</footer>
+
+<script>
+  function showPreview() {
+    document.getElementById("preview").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
